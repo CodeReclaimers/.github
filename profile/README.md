@@ -17,6 +17,11 @@ Julia implementation of NEAT-family neuroevolution algorithms, registered in the
 
 **Julia** · [Registry](https://juliahub.com/ui/Packages/General/NeatEvolution) · [Zenodo DOI](https://doi.org/10.5281/zenodo.19025462)
 
+### [Arborist.jl](https://github.com/CodeReclaimers/Arborist.jl)
+Generic, extensible genetic programming framework for Julia. Follows the Problem/Algorithm/Solve pattern from the SciML ecosystem and offers first-class support for NEAT neural topology evolution, multi-objective optimization (NSGA-II), quality-diversity search, and LLM-as-operator workflows.
+
+**Julia** · [Registry](https://juliahub.com/ui/Packages/General/Arborist) · [Zenodo DOI](https://doi.org/10.5281/zenodo.20076827)
+
 ## Consulting
 
 Alan McIntyre is available for consulting engagements in computational geometry, CAD reverse engineering, C++ scientific computing, Python scientific computing, and related areas.
